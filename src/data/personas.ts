@@ -16,7 +16,7 @@ export const PERSONAS: Persona[] = [
     id: "mahinda_rajapaksa",
     name: "Mahinda Rajapaksa",
     tier: 1,
-    coords: { geo: 70, integrity: -60, style: 90, social: 70, economy: -30 },
+    coords: { geo: 60, integrity: -55, style: 78, social: 52, economy: -30 },
     blurb:
       "The wartime president who ended the civil war and courted Beijing. Adored by a rural base, dogged by family-patronage allegations. The statist builder.",
   },
@@ -24,7 +24,7 @@ export const PERSONAS: Persona[] = [
     id: "gotabaya_rajapaksa",
     name: "Gotabaya Rajapaksa",
     tier: 1,
-    coords: { geo: 60, integrity: -50, style: -20, social: 80, economy: -20 },
+    coords: { geo: 55, integrity: -40, style: -35, social: 75, economy: -15 },
     blurb:
       'The ex-defence-secretary "technocrat" turned president, toppled by the 2022 Aragalaya. Militarist, China-friendly, tax-cutting.',
   },

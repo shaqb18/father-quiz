@@ -26,19 +26,28 @@ describe("data integrity", () => {
   });
 });
 
-describe("scoring — Mahinda worked example", () => {
+describe("scoring — spec worked example (formula check)", () => {
+  // Validates the distance/similarity maths against the spec's worked example.
+  // Uses literal coords (the spec's original Mahinda vector) so persona-coordinate
+  // tuning can't break the formula test.
   const user = { geo: 40, integrity: 70, style: 85, social: 75, economy: 20 };
-  const mahinda = PERSONAS.find((p) => p.id === "mahinda_rajapaksa")!;
+  const reference = {
+    id: "spec_example",
+    name: "Spec Example",
+    tier: 1 as const,
+    coords: { geo: 70, integrity: -60, style: 90, social: 70, economy: -30 },
+    blurb: "",
+  };
 
-  it("distance to Mahinda ≈ 142.7", () => {
-    const d = distance(user, mahinda);
+  it("distance ≈ 142.7", () => {
+    const d = distance(user, reference);
     // Δ = −30, +130, −5, +5, +50 → √20350 ≈ 142.65
     expect(d).toBeCloseTo(142.65, 1);
   });
 
   it("similarity ≈ 68%", () => {
     const MAX = Math.sqrt(5 * 200 * 200);
-    const sim = Math.round(100 * (1 - distance(user, mahinda) / MAX));
+    const sim = Math.round(100 * (1 - distance(user, reference) / MAX));
     expect(sim).toBe(68);
   });
 });

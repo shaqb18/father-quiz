@@ -19,8 +19,8 @@
  * in sync with src/data/personas.ts (or wire up a loader if you prefer).
  */
 const PERSONAS = [
-  ["Mahinda Rajapaksa", 70, -60, 90, 70, -30],
-  ["Gotabaya Rajapaksa", 60, -50, -20, 80, -20],
+  ["Mahinda Rajapaksa", 60, -55, 78, 52, -30],
+  ["Gotabaya Rajapaksa", 55, -40, -35, 75, -15],
   ["Ranil Wickremesinghe", -70, -20, -80, -40, 80],
   ["Anura Kumara Dissanayake", 0, 80, 50, 0, -50],
   ["Sajith Premadasa", -40, 30, 40, 20, -20],
