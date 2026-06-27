@@ -23,7 +23,7 @@ const PERSONAS = [
   ["Gotabaya Rajapaksa", 55, -40, -35, 75, -15],
   ["Ranil Wickremesinghe", -70, -20, -80, -40, 80],
   ["Anura Kumara Dissanayake", 0, 80, 50, 0, -50],
-  ["Sajith Premadasa", -40, 30, 40, 20, -20],
+  ["Sajith Premadasa", -45, 30, 55, 15, -35],
   ["Wimal Weerawansa", 50, -30, 80, 90, -60],
   ["Harsha de Silva", -80, 70, -60, -30, 60],
   ["Mervyn Silva", 10, -90, 60, 60, 0],

@@ -48,7 +48,7 @@ export const PERSONAS: Persona[] = [
     id: "sajith_premadasa",
     name: "Sajith Premadasa",
     tier: 1,
-    coords: { geo: -40, integrity: 30, style: 40, social: 20, economy: -20 },
+    coords: { geo: -45, integrity: 30, style: 55, social: 15, economy: -35 },
     blurb:
       "Welfare-populist son of a slain president; housing crusader and Leader of the Opposition. Centre-left \"social market\", India/West-friendly.",
   },
